@@ -1,15 +1,52 @@
+<p align="center">
+  <img src="profile/cards/01-header.svg" width="100%" alt="Mohamed Ahmed, software engineering student" />
+</p>
 
-# 💫 About Me:
-Full-Stack Web & Mobile Development Projects<br>Open Source Web & Mobile Applications<br>Advanced System Architecture & Cloud Services<br>.NET Core,Node js, Express js, Angular & Cross-Platform Mobile Dev<br>​I turn caffeine and logic into functional code! 
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=mohae0789&color=FF8A3D&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile views" />
+</p>
 
+<p align="center"><img src="profile/cards/02-about.svg" width="100%" alt="About me, as a chat" /></p>
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/mohamed300) 
+<p align="center"><img src="profile/cards/03-stack.svg" width="100%" alt="Tech stack on three rotating rings" /></p>
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=mohae0789&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+<p align="center">
+  <img src="profile/cards/04a-stats.svg" width="49%" alt="GitHub stats" />
+  <img src="profile/cards/04b-languages.svg" width="49%" alt="Most used languages" />
+</p>
+
+<p align="center"><img src="profile/cards/05-streak.svg" width="100%" alt="Contribution streak" /></p>
+
+<p align="center"><img src="profile/cards/06-tetris.svg" width="100%" alt="Contribution Tetris" /></p>
+
+<p align="center"><img src="profile/cards/07-activity.svg" width="100%" alt="Contribution activity, last 60 days" /></p>
+
+<p align="center"><img src="profile/cards/08-trophies.svg" width="100%" alt="Trophy cabinet" /></p>
+
+<p align="center"><img src="profile/cards/09-achievements.svg" width="100%" alt="GitHub achievements" /></p>
+
+<p align="center"><img src="profile/cards/10-competitive.svg" width="100%" alt="Competitive programming" /></p>
+
+<p align="center">
+  <a href="https://github.com/mohae0789/Sprouty"><img src="profile/cards/11-project-1.svg" width="49%" alt="Sprouty" /></a>
+  <a href="https://github.com/mohae0789/Match-Ticket-Booking"><img src="profile/cards/11-project-2.svg" width="49%" alt="Match Ticket Booking" /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/mohae0789/Share-Recipe"><img src="profile/cards/11-project-3.svg" width="49%" alt="Share Recipe" /></a>
+  <a href="https://github.com/mohae0789/Pets"><img src="profile/cards/11-project-4.svg" width="49%" alt="Pets" /></a>
+</p>
+
+<p align="center">
+  <a href="mailto:YOUR_EMAIL"><img src="profile/cards/12-link-1-gmail.svg" width="13.4%" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/mohamed300"><img src="profile/cards/12-link-2-linkedin.svg" width="13.4%" alt="LinkedIn" /></a>
+  <a href="https://github.com/mohae0789"><img src="profile/cards/12-link-3-github.svg" width="13.4%" alt="GitHub" /></a>
+  <a href="https://leetcode.com/u/YOUR_LEETCODE"><img src="profile/cards/12-link-4-leetcode.svg" width="13.4%" alt="LeetCode" /></a>
+  <a href="https://www.codechef.com/users/YOUR_CODECHEF"><img src="profile/cards/12-link-5-codechef.svg" width="13.4%" alt="CodeChef" /></a>
+  <a href="https://www.geeksforgeeks.org/user/YOUR_GFG"><img src="profile/cards/12-link-6-geeksforgeeks.svg" width="13.4%" alt="GeeksforGeeks" /></a>
+  <a href="https://www.hackerrank.com/profile/YOUR_HACKERRANK"><img src="profile/cards/12-link-7-hackerrank.svg" width="13.4%" alt="HackerRank" /></a>
+</p>
+
+<p align="center"><img src="profile/cards/12-footer.svg" width="100%" alt="Thanks for stopping by" /></p>username=mohae0789&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
 ![](https://streak-stats.demolab.com/?user=mohae0789&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=mohae0789&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
